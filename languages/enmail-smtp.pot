@@ -1,0 +1,982 @@
+# Copyright (C) 2026 Enwebs Estudios
+# This file is distributed under the GPL v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: EnMail SMTP 1.0.6\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/enmail-smtp\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-08T15:37:33+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.11.0\n"
+"X-Domain: enmail-smtp\n"
+
+#. Plugin Name of the plugin
+#: enmail-smtp.php
+#: includes/class-enmail-admin.php:80
+#: views/settings.php:17
+msgid "EnMail SMTP"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: enmail-smtp.php
+msgid "https://enwebs.net/free-tools/enmail-smtp"
+msgstr ""
+
+#. Description of the plugin
+#: enmail-smtp.php
+msgid "Make WordPress emails arrive: send them through any SMTP server (Gmail, Outlook, Brevo, SendGrid, Mailgun, Amazon SES and more) with one-click presets, a test tool with diagnosis and an email log."
+msgstr ""
+
+#. Author of the plugin
+#: enmail-smtp.php
+msgid "Enwebs Estudios"
+msgstr ""
+
+#. Author URI of the plugin
+#: enmail-smtp.php
+msgid "https://enwebs.net"
+msgstr ""
+
+#: includes/class-enmail-admin.php:44
+msgid "Email APIs"
+msgstr ""
+
+#: includes/class-enmail-admin.php:46
+msgid "Send through the API of your email service"
+msgstr ""
+
+#: includes/class-enmail-admin.php:48
+msgid "Brevo, SendGrid, Mailgun, Amazon SES, Postmark, Resend and more"
+msgstr ""
+
+#: includes/class-enmail-admin.php:49
+msgid "Faster and more reliable than SMTP, works where ports are blocked"
+msgstr ""
+
+#: includes/class-enmail-admin.php:50
+msgid "Backup connection: if one fails, the other one sends"
+msgstr ""
+
+#: includes/class-enmail-admin.php:55
+msgid "Alerts & reports"
+msgstr ""
+
+#: includes/class-enmail-admin.php:57
+msgid "Know when an email fails"
+msgstr ""
+
+#: includes/class-enmail-admin.php:59
+msgid "Instant alerts by email, Slack, Discord or Telegram"
+msgstr ""
+
+#: includes/class-enmail-admin.php:60
+msgid "Resend any email from the log and export the log to CSV"
+msgstr ""
+
+#: includes/class-enmail-admin.php:61
+msgid "Weekly delivery report"
+msgstr ""
+
+#: includes/class-enmail-admin.php:63
+msgid "Slack"
+msgstr ""
+
+#: includes/class-enmail-admin.php:63
+msgid "Discord"
+msgstr ""
+
+#: includes/class-enmail-admin.php:63
+msgid "Telegram"
+msgstr ""
+
+#: includes/class-enmail-admin.php:63
+msgid "Weekly report"
+msgstr ""
+
+#: includes/class-enmail-admin.php:68
+#: views/suite.php:43
+msgid "One license, every Pro feature"
+msgstr ""
+
+#: includes/class-enmail-admin.php:70
+msgid "EnMail SMTP: email APIs, backup connection, alerts, resend and CSV export"
+msgstr ""
+
+#: includes/class-enmail-admin.php:71
+msgid "EnMigrate, EnLogin and EnAdmin UI Pro features"
+msgstr ""
+
+#: includes/class-enmail-admin.php:72
+msgid "Automatic updates and priority support"
+msgstr ""
+
+#: includes/class-enmail-admin.php:81
+#: includes/class-enmail-admin.php:91
+msgid "Settings"
+msgstr ""
+
+#: includes/class-enmail-admin.php:82
+#: includes/class-enmail-admin.php:288
+#: views/settings.php:175
+#: views/test.php:14
+msgid "Send a test"
+msgstr ""
+
+#: includes/class-enmail-admin.php:83
+#: views/log-entry.php:16
+#: views/log.php:23
+msgid "Email log"
+msgstr ""
+
+#: includes/class-enmail-admin.php:87
+#: includes/class-enmail-admin.php:168
+#: views/help.php:11
+msgid "Help"
+msgstr ""
+
+#: includes/class-enmail-admin.php:92
+msgid "Docs"
+msgstr ""
+
+#: includes/class-enmail-admin.php:108
+msgid "Sending…"
+msgstr ""
+
+#: includes/class-enmail-admin.php:109
+msgid "Sent! Check the inbox (and the spam folder) of"
+msgstr ""
+
+#: includes/class-enmail-admin.php:110
+#: includes/class-enmail-mailer.php:103
+msgid "The email could not be sent."
+msgstr ""
+
+#: includes/class-enmail-admin.php:111
+msgid "Something went wrong. Please try again."
+msgstr ""
+
+#: includes/class-enmail-admin.php:112
+msgid "Delete every entry of the email log?"
+msgstr ""
+
+#: includes/class-enmail-admin.php:113
+msgid "Delete this entry?"
+msgstr ""
+
+#: includes/class-enmail-admin.php:114
+#: views/settings.php:115
+msgid "Show"
+msgstr ""
+
+#: includes/class-enmail-admin.php:115
+msgid "Hide"
+msgstr ""
+
+#: includes/class-enmail-admin.php:144
+msgid "EnMail SMTP sections"
+msgstr ""
+
+#: includes/class-enmail-admin.php:170
+msgid "Plugin website"
+msgstr ""
+
+#: includes/class-enmail-admin.php:193
+#: includes/class-enmail-admin.php:260
+msgid "You are not allowed to do this."
+msgstr ""
+
+#: includes/class-enmail-admin.php:242
+msgid "Settings saved. Send a test email to check them."
+msgstr ""
+
+#: includes/class-enmail-admin.php:248
+msgid "The email log is empty."
+msgstr ""
+
+#: includes/class-enmail-admin.php:254
+msgid "Entry deleted."
+msgstr ""
+
+#: includes/class-enmail-admin.php:264
+msgid "Enter a valid email address."
+msgstr ""
+
+#: includes/class-enmail-admin.php:274
+msgid "Email delivery (7 days)"
+msgstr ""
+
+#: includes/class-enmail-admin.php:284
+#: views/log-entry.php:10
+#: views/log.php:19
+msgid "Sent"
+msgstr ""
+
+#: includes/class-enmail-admin.php:285
+#: views/log-entry.php:10
+#: views/log.php:19
+msgid "Failed"
+msgstr ""
+
+#: includes/class-enmail-admin.php:286
+msgid "Delivered"
+msgstr ""
+
+#: includes/class-enmail-admin.php:288
+msgid "Open the email log"
+msgstr ""
+
+#. translators: %s: plugin names
+#: includes/class-enmail-admin.php:325
+msgid "%s is also active. Two SMTP plugins replace the same mailer, so emails may use the wrong settings. Keep only one active."
+msgstr ""
+
+#: includes/class-enmail-log.php:182
+msgid "image"
+msgstr ""
+
+#: includes/class-enmail-mailer.php:88
+msgid "Emails are turned off in EnMail SMTP."
+msgstr ""
+
+#. translators: 1: main mailer, 2: error
+#: includes/class-enmail-mailer.php:120
+msgid "Sent with the backup connection after %1$s failed: %2$s"
+msgstr ""
+
+#: includes/class-enmail-mailer.php:189
+msgid "This mailer is not available. Is Enwebs Suite Pro active?"
+msgstr ""
+
+#: includes/class-enmail-mailer.php:236
+msgid "hidden"
+msgstr ""
+
+#. translators: %s: site name
+#: includes/class-enmail-mailer.php:263
+msgid "[%s] EnMail SMTP test email"
+msgstr ""
+
+#: includes/class-enmail-mailer.php:267
+msgid "It works!"
+msgstr ""
+
+#. translators: 1: site name, 2: mailer
+#: includes/class-enmail-mailer.php:269
+msgid "This test email was sent from %1$s with %2$s."
+msgstr ""
+
+#. translators: 1: site name, 2: mailer
+#: includes/class-enmail-mailer.php:274
+msgid "It works! This test email was sent from %1$s with %2$s."
+msgstr ""
+
+#. translators: %s: plugin or file names
+#: includes/class-enmail-mailer.php:289
+msgid "The email was not sent: %s took it before EnMail SMTP could send it. Turn that plugin off, or set it to let emails through, and try again."
+msgstr ""
+
+#: includes/class-enmail-mailer.php:290
+msgid "The email was not sent: another plugin took it before EnMail SMTP could send it."
+msgstr ""
+
+#. translators: %s: file name
+#: includes/class-enmail-mailer.php:358
+msgid "the must-use file \"%s\""
+msgstr ""
+
+#: includes/class-enmail-mailer.php:375
+msgid "The server refused the username or password. Check them again; Gmail, Yahoo, iCloud and Outlook need an \"app password\", not your normal password."
+msgstr ""
+
+#: includes/class-enmail-mailer.php:377
+msgid "The site could not reach the SMTP server. Check the host name; many hostings block ports 25, 465 or 587. Try the other port (587 with TLS, 465 with SSL) or 2525, or ask your hosting to open it."
+msgstr ""
+
+#: includes/class-enmail-mailer.php:379
+msgid "The secure connection failed. Use SSL with port 465 and TLS with port 587. If your own server has a self-signed certificate, ask your hosting for its valid host name."
+msgstr ""
+
+#: includes/class-enmail-mailer.php:381
+msgid "The server does not let this account send from the \"From\" address. Set the From email to the same address as the SMTP account (or a verified sender) and turn on \"Force From email\"."
+msgstr ""
+
+#: includes/class-enmail-mailer.php:383
+msgid "PHP mail is not available on this server. Choose \"SMTP server\" and use the details of an email account or service."
+msgstr ""
+
+#: includes/class-enmail-mailer.php:385
+msgid "The SMTP host name does not exist. Check for typos (for example smtp.gmail.com)."
+msgstr ""
+
+#: includes/class-enmail-mailer.php:387
+msgid "SMTP authentication is disabled for this mailbox. In Microsoft 365, enable \"Authenticated SMTP\" for the user, or use a transactional email service."
+msgstr ""
+
+#: includes/class-enmail-mailer.php:389
+msgid "The account reached a sending limit. Wait or use a transactional email service with a higher limit."
+msgstr ""
+
+#: includes/class-enmail-mailer.php:400
+msgid "Check every SMTP field again and open the technical log below; the last lines from the server usually explain the problem."
+msgstr ""
+
+#: includes/class-enmail-presets.php:15
+msgid "Turn on 2-Step Verification in your Google account and create an \"App password\". Use your full Gmail address as username and the 16-letter app password."
+msgstr ""
+
+#: includes/class-enmail-presets.php:17
+msgid "SMTP AUTH must be enabled for the mailbox in the Microsoft 365 admin center. Username: the full email address."
+msgstr ""
+
+#: includes/class-enmail-presets.php:19
+msgid "Use your full address and an app password. Microsoft is phasing out password sign-in for personal accounts; if it is refused, use a transactional email service instead."
+msgstr ""
+
+#: includes/class-enmail-presets.php:21
+msgid "Create an app password in your Yahoo account security settings."
+msgstr ""
+
+#: includes/class-enmail-presets.php:23
+msgid "Create an app-specific password at appleid.apple.com. Username: your iCloud address."
+msgstr ""
+
+#: includes/class-enmail-presets.php:25
+msgid "Accounts in the EU data center use smtp.zoho.eu. Create an app password if two-factor authentication is on."
+msgstr ""
+
+#: includes/class-enmail-presets.php:27
+msgid "In Brevo › SMTP & API › SMTP, copy your SMTP login and create an SMTP key (it is the password)."
+msgstr ""
+
+#: includes/class-enmail-presets.php:29
+msgid "Username is literally \"apikey\". The password is an API key with \"Mail Send\" permission."
+msgstr ""
+
+#: includes/class-enmail-presets.php:31
+msgid "Use the SMTP credentials of your sending domain. EU domains use smtp.eu.mailgun.org."
+msgstr ""
+
+#: includes/class-enmail-presets.php:34
+msgid "Change the region in the host to yours. Create SMTP credentials in the SES console (they are not your AWS access keys)."
+msgstr ""
+
+#: includes/class-enmail-presets.php:36
+msgid "Use your Server API token as both username and password."
+msgstr ""
+
+#: includes/class-enmail-presets.php:38
+msgid "Username is \"SMTP_Injection\" and the password an API key with \"Send via SMTP\" permission. EU accounts use smtp.eu.sparkpostmail.com."
+msgstr ""
+
+#: includes/class-enmail-presets.php:40
+msgid "Username: your API key. Password: your secret key."
+msgstr ""
+
+#: includes/class-enmail-presets.php:42
+msgid "Username is \"resend\" and the password an API key."
+msgstr ""
+
+#: includes/class-enmail-presets.php:44
+msgid "Create an SMTP user in SMTP2GO. Port 2525 works when 587 is blocked by your hosting."
+msgstr ""
+
+#: includes/class-enmail-presets.php:46
+msgid "Create SMTP credentials in Settings › SMTP of your Elastic Email account."
+msgstr ""
+
+#: includes/class-enmail-presets.php:48
+msgid "Use the full email address created in hPanel and its password."
+msgstr ""
+
+#: includes/class-enmail-presets.php:50
+msgid "For Microsoft 365 mailboxes bought at GoDaddy, choose Microsoft 365 instead."
+msgstr ""
+
+#: includes/class-enmail-presets.php:52
+msgid "Use the full email address and its password. Some countries use smtp.ionos.es, .de or .co.uk."
+msgstr ""
+
+#: includes/class-enmail-presets.php:53
+msgid "My hosting (cPanel, Plesk…)"
+msgstr ""
+
+#: includes/class-enmail-presets.php:54
+msgid "Replace example.com with your domain, or use the server name your hosting shows in its email settings."
+msgstr ""
+
+#: includes/class-enmail-presets.php:55
+msgid "Other SMTP server"
+msgstr ""
+
+#: includes/class-enmail-presets.php:56
+msgid "Enter the details your email provider gives you."
+msgstr ""
+
+#: includes/class-enmail-settings.php:71
+msgid "Default (PHP mail)"
+msgstr ""
+
+#: includes/class-enmail-settings.php:72
+#: views/settings.php:68
+msgid "SMTP server"
+msgstr ""
+
+#: views/help.php:11
+msgid "Set up reliable email in a few minutes."
+msgstr ""
+
+#: views/help.php:14
+msgid "Full documentation"
+msgstr ""
+
+#: views/help.php:16
+msgid "Step-by-step guides for every feature, with examples, on our documentation site."
+msgstr ""
+
+#: views/help.php:17
+msgid "Open the documentation"
+msgstr ""
+
+#: views/help.php:23
+msgid "Getting started"
+msgstr ""
+
+#: views/help.php:26
+msgid "In Settings choose \"SMTP server\" and click your provider: host, port and encryption are filled in."
+msgstr ""
+
+#: views/help.php:27
+msgid "Enter the username and password (or SMTP key) of your email account or service."
+msgstr ""
+
+#: views/help.php:28
+msgid "Set the From email to an address of that account, and turn on \"Force this email\"."
+msgstr ""
+
+#: views/help.php:29
+msgid "Save and open \"Send a test\". If it fails, the result explains what to change."
+msgstr ""
+
+#: views/help.php:34
+msgid "Avoid the spam folder"
+msgstr ""
+
+#: views/help.php:36
+msgid "Ask your email provider for the DNS records of your domain and add them where your domain is managed:"
+msgstr ""
+
+#: views/help.php:38
+msgid "says which servers can send emails for your domain."
+msgstr ""
+
+#: views/help.php:39
+msgid "signs every email so it can't be faked."
+msgstr ""
+
+#: views/help.php:40
+msgid "tells receivers what to do with emails that fail the checks."
+msgstr ""
+
+#: views/help.php:47
+msgid "Questions"
+msgstr ""
+
+#: views/help.php:50
+msgid "Gmail says my password is wrong."
+msgstr ""
+
+#: views/help.php:51
+msgid "Google needs an \"App password\": turn on 2-Step Verification, then create one in your Google account security page."
+msgstr ""
+
+#: views/help.php:52
+msgid "The test times out."
+msgstr ""
+
+#: views/help.php:53
+msgid "Your hosting probably blocks that port. Try 587 with TLS, 465 with SSL or 2525, or ask your hosting."
+msgstr ""
+
+#: views/help.php:54
+msgid "Which plugin sends an email?"
+msgstr ""
+
+#: views/help.php:55
+msgid "The \"Sent by\" column of the email log shows the plugin or theme that called wp_mail()."
+msgstr ""
+
+#: views/help.php:56
+msgid "Can I keep the password out of the database?"
+msgstr ""
+
+#: views/help.php:57
+msgid "Yes: add define( 'ENMAIL_SMTP_PASS', 'your-password' ); to wp-config.php."
+msgstr ""
+
+#: views/help.php:58
+msgid "Another SMTP plugin is installed."
+msgstr ""
+
+#: views/help.php:59
+msgid "Keep only one active: both replace the same WordPress mailer."
+msgstr ""
+
+#: views/log-entry.php:10
+#: views/log.php:19
+msgid "Blocked"
+msgstr ""
+
+#: views/log-entry.php:14
+msgid "Email details"
+msgstr ""
+
+#: views/log-entry.php:18
+msgid "This entry no longer exists."
+msgstr ""
+
+#: views/log-entry.php:23
+msgid "Summary"
+msgstr ""
+
+#: views/log-entry.php:27
+#: views/log.php:57
+msgid "Subject"
+msgstr ""
+
+#: views/log-entry.php:28
+#: views/log.php:58
+msgid "To"
+msgstr ""
+
+#: views/log-entry.php:29
+#: views/log.php:60
+msgid "Date"
+msgstr ""
+
+#: views/log-entry.php:30
+#: views/log.php:59
+msgid "Sent by"
+msgstr ""
+
+#: views/log-entry.php:31
+msgid "Mailer"
+msgstr ""
+
+#: views/log-entry.php:34
+msgid "Message from the server:"
+msgstr ""
+
+#: views/log-entry.php:51
+msgid "Email"
+msgstr ""
+
+#: views/log-entry.php:55
+msgid "The content of this email was not saved."
+msgstr ""
+
+#: views/log-entry.php:56
+msgid "Turn on \"Keep the content of each email\" in Settings"
+msgstr ""
+
+#: views/log-entry.php:61
+msgid "From"
+msgstr ""
+
+#: views/log-entry.php:62
+msgid "Reply to"
+msgstr ""
+
+#: views/log-entry.php:65
+msgid "Attachments"
+msgstr ""
+
+#: views/log-entry.php:71
+msgid "Shown as plain text: images and other content of the email are not loaded, so opening it contacts no outside server."
+msgstr ""
+
+#: views/log-entry.php:90
+msgid "Resend emails and export the log"
+msgstr ""
+
+#: views/log-entry.php:91
+msgid "The separate Enwebs Suite Pro add-on adds a resend button and a CSV export of the log."
+msgstr ""
+
+#: views/log-entry.php:92
+msgid "See what Pro adds"
+msgstr ""
+
+#: views/log-entry.php:100
+msgid "Delete entry"
+msgstr ""
+
+#: views/log.php:23
+msgid "Every email your site sent, with its status and the plugin that sent it."
+msgstr ""
+
+#: views/log.php:27
+msgid "The log is turned off in Settings."
+msgstr ""
+
+#: views/log.php:31
+msgid "sent (30 days)"
+msgstr ""
+
+#: views/log.php:32
+msgid "failed"
+msgstr ""
+
+#: views/log.php:33
+msgid "blocked"
+msgstr ""
+
+#: views/log.php:39
+msgid "All"
+msgstr ""
+
+#: views/log.php:46
+msgid "Search email or subject"
+msgstr ""
+
+#: views/log.php:52
+msgid "No emails here yet."
+msgstr ""
+
+#: views/log.php:56
+msgid "Status"
+msgstr ""
+
+#: views/log.php:67
+msgid "(no subject)"
+msgstr ""
+
+#. translators: %d: number of emails
+#: views/log.php:83
+msgid "%d email"
+msgid_plural "%d emails"
+msgstr[0] ""
+msgstr[1] ""
+
+#: views/log.php:110
+msgid "Empty log"
+msgstr ""
+
+#: views/pro.php:25
+msgid "Enwebs Suite Pro add-on"
+msgstr ""
+
+#: views/pro.php:32
+#: views/suite.php:48
+msgid "Get Enwebs Suite Pro"
+msgstr ""
+
+#: views/pro.php:34
+msgid "Enwebs Suite Pro is a separate plugin. Already bought it? Download it from your account and upload it in Plugins › Add New."
+msgstr ""
+
+#: views/pro.php:35
+msgid "Upload plugin"
+msgstr ""
+
+#: views/settings.php:17
+msgid "Make sure every email of your site arrives: contact forms, orders, password resets and notifications."
+msgstr ""
+
+#: views/settings.php:21
+msgid "Right now emails go out with the server's PHP mail, which often ends in spam or never arrives. Choose \"SMTP server\" and a provider below."
+msgstr ""
+
+#: views/settings.php:32
+msgid "How emails are sent"
+msgstr ""
+
+#: views/settings.php:53
+msgid "Send through Brevo, SendGrid, Mailgun, Amazon SES and other APIs with Enwebs Suite Pro"
+msgstr ""
+
+#: views/settings.php:70
+msgid "Your provider (fills in the server details)"
+msgstr ""
+
+#: views/settings.php:83
+msgid "SMTP host"
+msgstr ""
+
+#: views/settings.php:87
+msgid "Port"
+msgstr ""
+
+#: views/settings.php:91
+msgid "Encryption"
+msgstr ""
+
+#: views/settings.php:95
+msgid "None"
+msgstr ""
+
+#: views/settings.php:100
+msgid "Use TLS automatically when the server offers it"
+msgstr ""
+
+#: views/settings.php:104
+msgid "The server needs a username and password"
+msgstr ""
+
+#: views/settings.php:107
+msgid "Username"
+msgstr ""
+
+#: views/settings.php:111
+msgid "Password"
+msgstr ""
+
+#: views/settings.php:113
+msgid "Defined in wp-config.php"
+msgstr ""
+
+#: views/settings.php:115
+msgid "Saved. Leave empty to keep it."
+msgstr ""
+
+#: views/settings.php:118
+msgid "The password is stored encrypted. For extra safety you can define it in wp-config.php:"
+msgstr ""
+
+#: views/settings.php:126
+msgid "Sender"
+msgstr ""
+
+#: views/settings.php:129
+msgid "From email"
+msgstr ""
+
+#: views/settings.php:131
+msgid "Empty: emails are sent from the SMTP account when it is an email address. Use an address of your own domain: Gmail and others refuse emails from addresses that don't match."
+msgstr ""
+
+#: views/settings.php:135
+msgid "Force this email"
+msgstr ""
+
+#: views/settings.php:135
+msgid "Also for emails from other plugins. Most providers only accept their own address."
+msgstr ""
+
+#: views/settings.php:138
+msgid "From name"
+msgstr ""
+
+#: views/settings.php:143
+msgid "Force this name"
+msgstr ""
+
+#: views/settings.php:147
+msgid "Return-Path same as From"
+msgstr ""
+
+#: views/settings.php:147
+msgid "Bounces go back to the sender address."
+msgstr ""
+
+#: views/settings.php:153
+msgid "Log and options"
+msgstr ""
+
+#: views/settings.php:157
+msgid "Keep an email log"
+msgstr ""
+
+#: views/settings.php:157
+msgid "Recipients, subject, status, error and which plugin sent it."
+msgstr ""
+
+#: views/settings.php:161
+msgid "Keep the content of each email"
+msgstr ""
+
+#: views/settings.php:161
+msgid "Also saves the sender, Cc, Bcc, attachment names and the message, so you can read each email in the log. It is stored in your database and deleted with the log entry."
+msgstr ""
+
+#: views/settings.php:164
+msgid "Keep entries for (days)"
+msgstr ""
+
+#: views/settings.php:169
+msgid "Stop all emails"
+msgstr ""
+
+#: views/settings.php:169
+msgid "For test or staging copies: nothing is sent and every email is logged as \"blocked\". Test emails still go out."
+msgstr ""
+
+#: views/settings.php:174
+msgid "Save settings"
+msgstr ""
+
+#: views/suite.php:21
+msgid "13 premium admin templates, menu editor, role profiles, dashboard builder and full white label"
+msgstr ""
+
+#: views/suite.php:22
+msgid "Backups to Google Drive, Dropbox, OneDrive and S3, unlimited schedules, encryption and staging sites"
+msgstr ""
+
+#: views/suite.php:23
+msgid "10 more login designs, social login, two-step verification, login modals and login security"
+msgstr ""
+
+#: views/suite.php:24
+msgid "12 email APIs, a backup connection, resend and CSV export from the log, and failure alerts"
+msgstr ""
+
+#: views/suite.php:25
+msgid "Delay JavaScript, AVIF images, local Google Fonts, video facades, CDN and Cloudflare"
+msgstr ""
+
+#: views/suite.php:26
+msgid "Cookie scanner, rules by country, consent statistics and more banner designs"
+msgstr ""
+
+#: views/suite.php:27
+msgid "Early firewall, country blocking, IP reputation, file monitoring and instant alerts"
+msgstr ""
+
+#: views/suite.php:28
+msgid "SMS and WhatsApp campaigns with 14 providers, replies inbox and campaigns through email APIs"
+msgstr ""
+
+#: views/suite.php:29
+msgid "Conditional logic, multi-step forms, file and signature fields, webhooks, Mailchimp and Brevo"
+msgstr ""
+
+#: views/suite.php:30
+msgid "Rich results schema, local business, redirects with a 404 log, content analysis and Search Console"
+msgstr ""
+
+#: views/suite.php:31
+msgid "13 more payment gateways, deposits, coupons, SMS reminders, staff and calendar sync"
+msgstr ""
+
+#: views/suite.php:32
+msgid "10 designs, countdown timers, a spin-to-win wheel, A/B tests and advanced targeting"
+msgstr ""
+
+#: views/suite.php:33
+msgid "Goals and funnels, WooCommerce revenue, campaign results and email reports"
+msgstr ""
+
+#: views/suite.php:34
+msgid "Several signers in order, reminders, SMS code and fingerprint checks, payment on signing and recurring invoices"
+msgstr ""
+
+#. translators: 1: name of this plugin, 2: number of plugins
+#: views/suite.php:46
+msgid "Enwebs Suite Pro unlocks the Pro features of %1$s and of every other Enwebs plugin you install: %2$d plugins, one license."
+msgstr ""
+
+#: views/suite.php:49
+msgid "Install it next to your Enwebs plugins and activate your license key. Your settings are kept. Includes automatic updates and priority support."
+msgstr ""
+
+#: views/suite.php:49
+msgid "Already bought it? Upload the plugin"
+msgstr ""
+
+#. translators: %s: name of this plugin
+#: views/suite.php:62
+msgid "What Pro adds to %s"
+msgstr ""
+
+#: views/suite.php:75
+msgid "Every Enwebs plugin, one license"
+msgstr ""
+
+#: views/suite.php:76
+msgid "The free plugins are complete on their own. With Enwebs Suite Pro each one you install gets its Pro features, marked with a gold crown in its menu."
+msgstr ""
+
+#: views/suite.php:91
+msgid "This plugin"
+msgstr ""
+
+#: views/suite.php:93
+msgid "Installed"
+msgstr ""
+
+#: views/suite.php:95
+msgid "Get the free plugin"
+msgstr ""
+
+#: views/suite.php:104
+msgid "One price for all of them"
+msgstr ""
+
+#: views/suite.php:105
+msgid "Plans for 1 site, 3 sites or unlimited sites, with updates and support."
+msgstr ""
+
+#: views/suite.php:107
+msgid "See plans"
+msgstr ""
+
+#: views/test.php:14
+msgid "Check that your settings work before your visitors need them."
+msgstr ""
+
+#: views/test.php:19
+msgid "Test email"
+msgstr ""
+
+#: views/test.php:23
+msgid "Send to"
+msgstr ""
+
+#: views/test.php:28
+msgid "HTML email"
+msgstr ""
+
+#: views/test.php:28
+msgid "Turn it off to send plain text."
+msgstr ""
+
+#. translators: %s: mailer name
+#: views/test.php:33
+msgid "It will be sent with: %s"
+msgstr ""
+
+#: views/test.php:35
+msgid "change"
+msgstr ""
+
+#: views/test.php:37
+msgid "Send test email"
+msgstr ""
+
+#: views/test.php:44
+msgid "Result"
+msgstr ""
+
+#: views/test.php:49
+msgid "Technical log (passwords hidden)"
+msgstr ""
+
+#: views/test.php:55
+msgid "Good to know"
+msgstr ""
+
+#: views/test.php:58
+msgid "Look in the spam folder too. If it lands there, set up SPF and DKIM for your domain with your email provider."
+msgstr ""
+
+#: views/test.php:59
+msgid "Send the test to an address of another provider (for example Gmail) to be sure it really leaves your server."
+msgstr ""
+
+#: views/test.php:60
+msgid "Every test is also saved in the email log."
+msgstr ""
